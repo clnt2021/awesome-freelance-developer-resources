@@ -173,7 +173,7 @@ This list will help you to decide and choose which skill and tech stack that you
 
 
 ## Tools for Freelance Developer
-TBD
+- [IMBA Wallet](https://imbawallet.com/) - Crypto-funded virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs for 150+ countries, ~20,000 gift cards, and MIT Ed25519 Agent API/MCP.
 
 ## Gadgets for Freelance Developer
 TBD
